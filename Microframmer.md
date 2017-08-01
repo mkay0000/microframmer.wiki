@@ -10,5 +10,6 @@ Microframmer is a web application framework with less functions but enough for n
 
 ***
 ## Microframmer directory hierarchy -
+![Microframmer directories](https://image.prntscr.com/image/D7hRJOC3QHKbq3GnnioE4g.png)
 
 
